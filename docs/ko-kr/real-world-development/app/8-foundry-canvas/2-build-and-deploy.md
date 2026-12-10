@@ -44,7 +44,7 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 4. **Create new hosted agents** 미리 보기에서 다음을 입력합니다.
 
    ```plaintext
-   Scaffold a hosted agent named Backer Concierge in agent/backer-concierge, connected to the tailspin-toys project and the model deployment I just confirmed. Use Microsoft Agent Framework with the Responses API. Ground it in db/catalog.json and ensure it meets the acceptance criteria in this issue. Keep a single azure.yaml at the repository root with the hosted-agent service pointing to agent/backer-concierge. Make sure the deployed agent includes the catalog data it needs, and add focused tests.
+   방금 확인한 tailspin-toys 프로젝트와 모델 배포에 연결된 Backer Concierge 호스팅 에이전트를 agent/backer-concierge에 스캐폴드해 주세요. Microsoft Agent Framework와 Responses API를 사용해 주세요. db/catalog.json을 근거로 삼고 이 이슈의 승인 기준을 충족하게 해 주세요. 리포지토리 루트에 단일 azure.yaml을 유지하고 호스팅 에이전트 서비스가 agent/backer-concierge를 가리키게 해 주세요. 배포된 에이전트에 필요한 카탈로그 데이터가 포함되게 하고 집중 테스트를 추가해 주세요.
    ```
 
    Canvas는 프롬프트와 현재 구독 및 Foundry 프로젝트 컨텍스트를 Copilot에 전달합니다. Agent Framework + Responses API 샘플을 검색하며, **Agent with Local Tools (Responses, Agent Framework, Python)** 같은 선택 항목이 나타날 수 있습니다.
@@ -127,11 +127,11 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 14. 동일한 대화에서 다음 프롬프트를 보내 **대화 연속성**을 테스트합니다.
 
     ```text
-    Show me two highly rated strategy games.
+    평점이 높은 전략 게임 두 개를 보여 주세요.
     ```
 
     ```text
-    Which of those has the higher rating?
+    그중 평점이 더 높은 게임은 무엇입니까?
     ```
 
     예상 결과: 두 번째 응답은 첫 번째 응답의 두 게임만 언급하고 카탈로그 평점을 올바르게 비교합니다.

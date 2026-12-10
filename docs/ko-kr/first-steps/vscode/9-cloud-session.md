@@ -27,7 +27,7 @@ lastUpdated: 2026-10-05
 2. 새 세션을 시작하고 인수 기준이 명확한 독립적인 기능을 맡깁니다.
 
    ```plaintext
-   Add a theme picker to the space quiz with three named themes: Deep Space, Launch Pad, and Lunar. Persist the choice in localStorage, keep everything in the single index.html with no dependencies, keep contrast accessible in every theme, and open a pull request when the tests pass.
+   Deep Space, Launch Pad, Lunar라는 세 가지 명명된 테마를 제공하는 테마 선택기를 space quiz에 추가해 주세요. 선택한 테마를 localStorage에 저장하고 종속성이 없는 단일 index.html에 모든 내용을 유지하며 각 테마의 대비가 접근성을 만족하게 한 다음 테스트가 통과하면 풀 리퀘스트를 열어 주세요.
    ```
 
 3. 노트북을 닫습니다. 작업은 GitHub에서 계속되며 풀 리퀘스트로 전달됩니다.

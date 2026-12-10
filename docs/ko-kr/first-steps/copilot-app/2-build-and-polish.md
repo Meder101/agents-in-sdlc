@@ -20,7 +20,7 @@ lastUpdated: 2026-09-28
 `space-quiz` 세션에서 다음 프롬프트를 보냅니다.
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with emoji reaction at the end. Center in a narrow column. Single index.html, no server/dependencies. Polished, sans-serif, 14–16px body, prefers-color-scheme. Open in the integrated browser.
+10개 문제로 구성된 우주 탐험 퀴즈를 만들어 주세요. 진행률 표시줄, 점수 카운터, 다채로운 애니메이션 피드백(정답은 초록색, 오답은 흔들림)을 추가해 주세요. 마지막에는 이모지 반응이 있는 결과 화면을 보여 주세요. 좁은 열의 가운데에 배치하고, 단일 index.html로 작성하며 서버나 종속성을 사용하지 마세요. 세련된 sans-serif 글꼴과 14–16px 본문을 사용하고 prefers-color-scheme을 지원해 주세요. 통합 브라우저에서 엽니다.
 ```
 
 에이전트가 작업을 마치면 여러 문제를 풀어 보고 다음 사항을 확인합니다.
